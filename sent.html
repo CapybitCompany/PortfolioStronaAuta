@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Wiadomość wysłana</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="bbbb.jpg" type="image/png">
+</head>
+<body>
+
+<nav>
+    <div class="logo">AUTOHAUS.de</div>
+    <div>
+        <a href="index.html">Strona główna</a>
+        <a href="contact.html">Kontakt</a>
+    </div>
+</nav>
+
+<section class="sent-wrapper fade-in">
+    <div class="sent-card">
+        <h2>Dziękujemy!</h2>
+        <p class="sent-sub">Twoja wiadomość została pomyślnie wysłana.</p>
+
+        <h3>Wysłane dane</h3>
+
+        <div class="sent-data">
+            <p><strong>Imię:</strong> <span id="out_imie"></span></p>
+            <p><strong>Nazwisko:</strong> <span id="out_nazwisko"></span></p>
+            <p><strong>Typ:</strong> <span id="out_typ"></span></p>
+            <p><strong>Wiadomość:</strong> <span id="out_wiadomosc"></span></p>
+        </div>
+
+        <a href="index.html" class="back-btn">Powrót na stronę główną</a>
+    </div>
+</section>
+
+<script>
+    const params = new URLSearchParams(window.location.search);
+
+    document.getElementById("out_imie").textContent = params.get("imie");
+    document.getElementById("out_nazwisko").textContent = params.get("nazwisko");
+    document.getElementById("out_typ").textContent = params.get("typ");
+    document.getElementById("out_wiadomosc").textContent = params.get("wiadomosc");
+</script>
+
+</body>
+</html>

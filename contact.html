@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Kontakt — AUTOHAUS.de</title>
+    <link rel="stylesheet" href="styles.css">
+     <link rel="icon" href="bbbb.jpg" type="image/png">
+</head>
+<body>
+
+<nav>
+    <div class="logo">AUTOHAUS.de</div>
+    <div>
+        <a href="index.html">Strona główna</a>
+        <a href="contact.html">Kontakt</a>
+    </div>
+</nav>
+
+<div class="contact-banner"></div>
+
+<section class="contact-wrapper fade-in">
+    <div class="contact-card">
+        <h2>Skontaktuj się z nami</h2>
+        <p class="contact-sub">
+            Jesteśmy do Twojej dyspozycji. Wypełnij formularz, a odpowiemy tak szybko, jak to możliwe.
+        </p>
+
+        <form id="contactForm">
+
+            <div class="input-group">
+                <label>Imię</label>
+                <input type="text" name="imie" required>
+            </div>
+
+            <div class="input-group">
+                <label>Nazwisko</label>
+                <input type="text" name="nazwisko" required>
+            </div>
+
+            <div class="input-group">
+                <label>Typ wiadomości</label>
+                <select name="typ" required>
+                    <option value="Pytanie">Pytanie</option>
+                    <option value="Zamówienie">Zamówienie</option>
+                    <option value="Rezerwacja">Rezerwacja</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>Wiadomość</label>
+                <textarea name="wiadomosc" rows="6" required></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">Wyślij wiadomość</button>
+
+        </form>
+    </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
